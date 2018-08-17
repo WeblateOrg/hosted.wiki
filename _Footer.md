@@ -1,0 +1,1 @@
+Hosted Weblate can be place for translating your project, please check [our hosting page](https://weblate.org/hosting/) for more details.
