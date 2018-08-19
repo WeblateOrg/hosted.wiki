@@ -20,3 +20,7 @@ Checklist for approving free hosting.
 * Is person submitting project to Weblate active upstream?
 * We want translations to be first class citizen in upstream and that's not possible with somebody taking care of them.
 * The repository integration requires admin permissions.
+
+## Generally
+
+* Don't hesitate to ask for clarification if something is unclear.
